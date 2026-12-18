@@ -1,0 +1,22 @@
+import 'dotenv/config';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const currentDir = path.dirname(fileURLToPath(import.meta.url));
+
+/**
+ * Única fuente de verdad para la configuración.
+ * El resto de la aplicación importa `env` y nunca lee `process.env` directamente.
+ */
+export const env = Object.freeze({
+  nodeEnv: process.env.NODE_ENV || 'development',
+  port: Number(process.env.PORT || 4000),
+  allowedOrigins: (process.env.CLIENT_ORIGIN || 'http://localhost:5173')
+    .split(',')
+    .map((origin) => origin.trim()),
+  database: {
+    url: process.env.DATABASE_URL,
+    ssl: process.env.DATABASE_SSL === 'true',
+  },
+  uploadsDir: path.resolve(currentDir, '../../uploads'),
+});
