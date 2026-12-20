@@ -1,0 +1,1 @@
+{"version":3,"file":"health.service.js","sourceRoot":"","sources":["../../src/services/health.service.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,gBAAgB,MAAM,sCAAsC,CAAC;AAOzE,MAAM,CAAC,KAAK,UAAU,WAAW;IAC/B,MAAM,gBAAgB,CAAC,IAAI,EAAE,CAAC;IAC9B,OAAO,EAAE,MAAM,EAAE,IAAI,EAAE,OAAO,EAAE,eAAe,EAAE,CAAC;AACpD,CAAC"}
